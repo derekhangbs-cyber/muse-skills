@@ -1,0 +1,5 @@
+name: agent_reach
+title: "Agent Reach"
+description: "只读读取小红书、B站、X、Reddit、YouTube字幕、GitHub、V2EX、雪球、LinkedIn等平台内容。本地命令为本技能目录 bin/agent-reach。"
+category: "Work and knowledge"
+include_in_prompt: false

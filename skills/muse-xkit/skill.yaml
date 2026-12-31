@@ -1,0 +1,5 @@
+name: muse_xkit
+title: "muse-xkit X 工具箱"
+description: "免 API Key、免账号 cookie 读取 X：读帖、评论、账号动态、五语言搜索、趋势与中文平台热榜。入口 scripts/xkit.py。"
+category: "Work and knowledge"
+include_in_prompt: false

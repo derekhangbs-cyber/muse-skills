@@ -1,0 +1,5 @@
+name: muse_video_prompt_skill
+title: "Muse 视频提示词工作流"
+description: "Muse Video 2 视频创作闭环：人物与场景设定、六段式提示词、镜头运镜、长片分段拼接与抽帧质检。"
+category: "Media"
+include_in_prompt: false

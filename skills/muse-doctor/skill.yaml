@@ -1,0 +1,5 @@
+name: muse_doctor
+title: "Muse Doctor 体检"
+description: "给 Muse 工作区做安全体检：排查密钥泄露、危险指令、失效技能、臃肿上下文文件与死链，先报告再决定修复。"
+category: "Work and knowledge"
+include_in_prompt: false
